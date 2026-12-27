@@ -374,6 +374,7 @@ Leetcode DSA Questions
 | [3875-construct-uniform-parity-array-i](https://github.com/Perfect-Amit/Data-Structure-and-Algorithm-Using-Python/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Perfect-Amit/Data-Structure-and-Algorithm-Using-Python/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/Perfect-Amit/Data-Structure-and-Algorithm-Using-Python/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Perfect-Amit/Data-Structure-and-Algorithm-Using-Python/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -842,6 +843,7 @@ Leetcode DSA Questions
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Perfect-Amit/Data-Structure-and-Algorithm-Using-Python/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Perfect-Amit/Data-Structure-and-Algorithm-Using-Python/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Perfect-Amit/Data-Structure-and-Algorithm-Using-Python/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Perfect-Amit/Data-Structure-and-Algorithm-Using-Python/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Perfect-Amit/Data-Structure-and-Algorithm-Using-Python/tree/master/3983-subsequence-after-one-replacement) |
 ## Quickselect
 |  |
@@ -963,6 +965,7 @@ Leetcode DSA Questions
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Perfect-Amit/Data-Structure-and-Algorithm-Using-Python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Perfect-Amit/Data-Structure-and-Algorithm-Using-Python/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3838-weighted-word-mapping](https://github.com/Perfect-Amit/Data-Structure-and-Algorithm-Using-Python/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/Perfect-Amit/Data-Structure-and-Algorithm-Using-Python/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
 | ------- |
